@@ -1,0 +1,2609 @@
+id: 87353ce1-ea34-4644-b498-af2686d623dc
+name: CloudNative Application Deployment Architecture
+schemaVersion: designs.meshery.io/v1beta3
+version: 0.0.6
+components:
+  - id: d2dc0ca8-a173-4a56-966f-acd7083a0d32
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: namespace-jg
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-opacity: 0.5
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: dashed
+      border-width: 2
+      height: 80
+      opacity: 1
+      padding: 6
+      position:
+        x: 744
+        y: 581
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/namespace-color.svg
+      svgComplete: ui/public/static/img/meshmodels/kubernetes/complete/namespace-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/namespace-white.svg
+      width: 80
+      z-index: 3
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: parent
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: Namespace
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 13e60b45-ff23-4f07-85eb-4d0a3bd02730
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: ingress-pl
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 24
+      opacity: 1
+      padding: 6
+      position:
+        x: 778.1075268817204
+        y: 607.1182795698925
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: circle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/ingress-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/ingress-white.svg
+      width: 24
+      z-index: 4
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: networking.k8s.io/v1
+      kind: Ingress
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 1362e138-5422-4f91-af48-16de6619777d
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: ingress-class-td
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 24
+      opacity: 1
+      padding: 6
+      position:
+        x: 760.179211469534
+        y: 627.4516129032257
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: circle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/ingressclass-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/ingressclass-white.svg
+      width: 24
+      z-index: 5
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: false
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      spec: {}
+    component:
+      version: networking.k8s.io/v1
+      kind: IngressClass
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 97f0f485-4f24-4d67-a294-788f905a3541
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: service-bu
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      background-position-y: "4.5"
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 20
+      opacity: 1
+      padding: 12
+      position:
+        x: 761.4910394265233
+        y: 611.4910394265232
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-triangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/service-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/service-white.svg
+      width: 20
+      z-index: 6
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: Service
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 0217246c-b981-4ce7-96b1-50c4fc7d2434
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: service-yy
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      background-position-y: "4.5"
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 20
+      opacity: 1
+      padding: 12
+      position:
+        x: 745.5304659498208
+        y: 613.6774193548387
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-triangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/service-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/service-white.svg
+      width: 20
+      z-index: 7
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: Service
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 7111c0c7-676b-402e-b5f6-4b205783f360
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: service-db
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      background-position-y: "4.5"
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 20
+      opacity: 1
+      padding: 12
+      position:
+        x: 799.752688172043
+        y: 599.9032258064516
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-triangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/service-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/service-white.svg
+      width: 20
+      z-index: 8
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: Service
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+    schemaVersion: ""
+    version: ""
+    displayName: default
+    description: ""
+    format: ""
+    model: null
+    modelReference:
+      displayName: ""
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: ""
+      name: kubernetes
+      registrant:
+        kind: ""
+      version: ""
+    styles:
+      background-image: none
+      background-opacity: 0.5
+      border-style: dashed
+      border-width: 2
+      height: 80
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/namespace-color.svg
+      svgComplete: ui/public/static/img/meshmodels/kubernetes/complete/namespace-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/namespace-white.svg
+      width: 80
+    capabilities: null
+    status: null
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: false
+      published: false
+    configuration: null
+    component:
+      version: ""
+      kind: Namespace
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: deployment-qt
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-opacity: 0.5
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 2
+      height: 24
+      opacity: 1
+      padding: 6
+      position:
+        x: 767.6129032258065
+        y: 615.2078853046595
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/deployment-color.svg
+      svgComplete: ui/public/static/img/meshmodels/kubernetes/complete/deployment-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/deployment-white.svg
+      width: 24
+      z-index: 9
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: parent
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+      spec: {}
+    component:
+      version: apps/v1
+      kind: Deployment
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: deployment-on
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-opacity: 0.5
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 2
+      height: 24
+      opacity: 1
+      padding: 6
+      position:
+        x: 750.3405017921147
+        y: 638.1648745519713
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/deployment-color.svg
+      svgComplete: ui/public/static/img/meshmodels/kubernetes/complete/deployment-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/deployment-white.svg
+      width: 24
+      z-index: 10
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: parent
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+      spec: {}
+    component:
+      version: apps/v1
+      kind: Deployment
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: c76bdd11-123b-41da-bed2-8c854f3b1466
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: config-map-bm
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 24
+      opacity: 1
+      padding: 6
+      position:
+        x: 767.3942652329749
+        y: 597.2795698924731
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: bottom-round-rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/configmap-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/configmap-white.svg
+      width: 24
+      z-index: 11
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: ConfigMap
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 0500e9db-6f25-481b-8dfc-75d5e8462a1c
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: secret-dy
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-clip: node
+      background-image-containment: over
+      background-opacity: 0
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 32
+      opacity: 1
+      padding: 1
+      position:
+        x: 763.8960573476703
+        y: 635.1039426523297
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: shield
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/secret-color.svg
+      svgComplete: ui/public/static/img/meshmodels/kubernetes/complete/secret-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/secret-white.svg
+      width: 32
+      z-index: 12
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: Secret
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 9b50aa5c-ca6a-4546-a75a-5d88dd68bc38
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: stateful-set-kh
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 0.2
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 15
+      opacity: 1
+      padding: 6
+      position:
+        x: 805.2186379928315
+        y: 638.820788530466
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/statefulset-color.svg
+      svgComplete: ui/public/static/img/meshmodels/kubernetes/complete/statefulset-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/statefulset-white.svg
+      width: 15
+      x: 12
+      y: 20
+      z-index: 13
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: parent
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+      spec: {}
+    component:
+      version: apps/v1
+      kind: StatefulSet
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: c7c93696-aa9f-4d1a-b0f5-b810d3f20e5e
+    schemaVersion: components.meshery.io/v1beta2
+    version: v1.0.0
+    displayName: persistent-volume-claim-ac
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    styles:
+      background-opacity: 1
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-width: 0
+      height: 24
+      opacity: 1
+      padding: 6
+      position:
+        x: 751.8709677419355
+        y: 629.2007168458781
+      primaryColor: '#326CE5'
+      secondaryColor: '#7aa1f0'
+      shape: round-rectangle
+      svgColor: ui/public/static/img/meshmodels/kubernetes/color/persistentvolumeclaim-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/kubernetes/white/persistentvolumeclaim-white.svg
+      width: 24
+      z-index: 14
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      instanceDetails: null
+      isAnnotation: false
+      isNamespaced: true
+      published: false
+      source_uri: git://github.com/kubernetes/kubernetes/master/api/openapi-spec/v3
+    configuration:
+      metadata:
+        namespace: default
+    component:
+      version: v1
+      kind: PersistentVolumeClaim
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+relationships:
+  - id: 0e6137b0-548c-5e5e-898e-e6a2820abfb2
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 97f0f485-4f24-4d67-a294-788f905a3541
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - containerPort
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: d23b5a22-5264-5fff-ab7b-96d852641d27
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 97f0f485-4f24-4d67-a294-788f905a3541
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - containerPort
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: a0adacab-d499-52b8-9d47-e1a94fe09a97
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 0217246c-b981-4ce7-96b1-50c4fc7d2434
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - containerPort
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: cc8e859a-24b1-52ad-86e2-804871421fb2
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 0217246c-b981-4ce7-96b1-50c4fc7d2434
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - containerPort
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: b8f983bd-ad93-53c2-ab78-e49ae91ad05e
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 7111c0c7-676b-402e-b5f6-4b205783f360
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - containerPort
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: b12223c4-3a14-57eb-a914-bbc56fe1d8ef
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 7111c0c7-676b-402e-b5f6-4b205783f360
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - containerPort
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: 88fc6451-ea2f-5cba-9667-ebc4fa124815
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 97f0f485-4f24-4d67-a294-788f905a3541
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - name
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: 6d8c66ef-e8a2-5245-a0bb-6675164bc793
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 97f0f485-4f24-4d67-a294-788f905a3541
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - name
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: b8c1e4b8-9817-511a-9db9-e4e611feaf3e
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 0217246c-b981-4ce7-96b1-50c4fc7d2434
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - name
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: 2a93c3e2-819c-5500-b698-25ac66f599bd
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 0217246c-b981-4ce7-96b1-50c4fc7d2434
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - name
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: c066bbff-73a6-5a1c-b841-25524bbc5254
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 7111c0c7-676b-402e-b5f6-4b205783f360
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - name
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: ffdaa8af-f399-55ed-a1f9-62b94db17519
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 7111c0c7-676b-402e-b5f6-4b205783f360
+              kind: Service
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                    - selector
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - targetPort
+                  - - configuration
+                    - spec
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+          to:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: Deployment
+              match: {}
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - selector
+                    - matchLabels
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - name
+                  - - configuration
+                    - spec
+                    - template
+                    - spec
+                    - containers
+                    - "0"
+                    - ports
+                    - "0"
+                    - protocol
+                patchStrategy: replace
+    subType: network
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: 51e9b1fb-0bfd-588e-81db-cac6d8dabf68
+    evaluationQuery: ""
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: c7c93696-aa9f-4d1a-b0f5-b810d3f20e5e
+              kind: PersistentVolumeClaim
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - configuration
+                    - spec
+                patchStrategy: replace
+          to:
+            - id: 9b50aa5c-ca6a-4546-a75a-5d88dd68bc38
+              kind: StatefulSet
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - spec
+                    - volumeClaimTemplates
+                    - "0"
+                    - spec
+                patchStrategy: replace
+    subType: reference
+    status: approved
+    type: non-binding
+    version: v1.0.0
+  - id: 20435280-1926-597a-a21b-514884b65702
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 13e60b45-ff23-4f07-85eb-4d0a3bd02730
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 02545320-de71-5bba-b771-ccc649c08a79
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 97f0f485-4f24-4d67-a294-788f905a3541
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: d7288dac-9cfa-54ec-a7f2-071438d79290
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 0217246c-b981-4ce7-96b1-50c4fc7d2434
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 05b46a17-f609-5fe2-9be4-4bc1d650ca33
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 7111c0c7-676b-402e-b5f6-4b205783f360
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 27b82edb-bb21-5791-a5b6-ace08aaaa63d
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 582ec64c-e5a3-4e18-9aba-19e9dbc1e2bb
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 7e32996b-47d2-587a-8770-e1f8e3386f9f
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 73f1bd5b-936f-4913-985a-5e206e709b77
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 407329cd-cb86-59a7-9d41-021d01e996cd
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: c76bdd11-123b-41da-bed2-8c854f3b1466
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 422c7b99-53a7-52e2-8c04-c36a05377437
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 0500e9db-6f25-481b-8dfc-75d5e8462a1c
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: 85bf7459-e045-5b0e-9b0a-37e25c87ffd9
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: 9b50aa5c-ca6a-4546-a75a-5d88dd68bc38
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
+  - id: f329a035-f496-5851-8805-b6415d3ca1df
+    evaluationQuery: ""
+    kind: hierarchical
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Kubernetes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: v1.38.0-rc.1
+      name: kubernetes
+      registrant:
+        kind: github
+      version: v1.0.0
+    schemaVersion: relationships.meshery.io/v1beta2
+    selectors:
+      - allow:
+          from:
+            - id: c7c93696-aa9f-4d1a-b0f5-b810d3f20e5e
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch:
+                mutatedRef:
+                  - - configuration
+                    - metadata
+                    - namespace
+                patchStrategy: replace
+          to:
+            - id: 15f1cec6-143c-41b6-b6da-5f4a8d6ac5f2
+              kind: Namespace
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: kubernetes
+                registrant:
+                  kind: github
+                version: ""
+              patch:
+                mutatorRef:
+                  - - displayName
+                patchStrategy: replace
+    subType: inventory
+    status: approved
+    type: parent
+    version: v1.0.0
